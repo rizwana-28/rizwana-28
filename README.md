@@ -4,7 +4,7 @@
 
 
 
-## RIZANA P
+# RIZWANA P
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Graduate;Currently+Learning+Python;Exploring+Machine+Learning;Learning+SQL+%26+Data+Science" alt="Typing SVG"/>
 
